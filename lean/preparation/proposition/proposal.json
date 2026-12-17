@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$G$ be a finite simple group",
+      "id": "group",
+      "lean_fragment": "[Group G] [Finite G] [IsSimpleGroup G]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$p_{1},p_{2}$ be any (not\nnecessarily distinct) prime divisors of $|G|$",
+      "id": "primes",
+      "lean_fragment": "∀ p q : ℕ, p.Prime → q.Prime → p ∣ Nat.card G → q ∣ Nat.card G →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "find Sylow $p_{i}$-subgroups\n$H_{i}$",
+      "id": "pair",
+      "lean_fragment": "∃ (P : Sylow p G) (Q : Sylow q G)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$G=\\langle H_{1},H_{2}\\rangle$",
+      "id": "generate",
+      "lean_fragment": "(P : Subgroup G) ⊔ (Q : Subgroup G) = ⊤",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-47969809676fc2a9d329be5a7e133be88df63719",
+  "reading": {
+    "en": {
+      "contribution": "A positive answer would let us prescribe both primes before choosing two Sylow subgroups that generate a finite simple group.",
+      "credit": "T. Breuer and R. M. Guralnick proposed the question. T. C. Burness communicated it in the Kourovka Notebook. The Formal Conjectures authors give a Lean statement. Burness and Guralnick proved the nonabelian case when one of the primes is two.",
+      "motivation": "A prime divisor determines the order of a Sylow subgroup. How much freedom remains to choose two such subgroups so that no proper subgroup contains them both?",
+      "statement": "Let $G$ be a finite simple group. For any primes $p,q$ dividing $|G|$, possibly equal, do there exist a Sylow $p$-subgroup $P$ and a Sylow $q$-subgroup $Q$ with $\\langle P,Q\\rangle=G$?",
+      "title": "Can Sylow subgroups for any two prescribed primes generate a finite simple group?"
+    },
+    "zh": {
+      "contribution": "若答案肯定，就能先任意指定群阶的两个素因子，再选出对应的两个西洛子群共同生成这个有限单群。",
+      "credit": "T. Breuer 和 R. M. Guralnick 提出此问，T. C. Burness 将它介绍到《考罗夫卡笔记》。Formal Conjectures 作者给出 Lean 陈述。Burness 和 Guralnick 已证明非阿贝尔群中至少一个指定素数为二的情形。",
+      "motivation": "选定一个素因子就确定了相应西洛子群的阶。能否利用选择子群的自由，使它们不同时落在任何真子群中？",
+      "statement": "设 $G$ 为有限单群，$p,q$ 为整除 $|G|$ 的任意两个素数，允许 $p=q$。能否选出西洛 $p$ 子群 $P$ 和西洛 $q$ 子群 $Q$，使得 $\\langle P,Q\\rangle=G$？",
+      "title": "任意指定两个素数，能否选出两个对应的西洛子群生成有限单群？"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-081829-1736-SimpleGroupGenerationByTwoPrescribedSylowSubgroups",
+  "review_scope": {
+    "boundary_cases": "The trivial group is excluded. Repeated primes are allowed. For a group of prime order both choices must be the full group.",
+    "correspondence": {
+      "conclusion": "Let $G$ be a finite simple group. For any primes $p,q$ dividing $|G|$, possibly equal, do there exist a Sylow $p$-subgroup $P$ and a Sylow $q$-subgroup $Q$ with $\\langle P,Q\\rangle=G$?",
+      "correspondence": "The two prime variables have independent primality and divisibility hypotheses without a disequality. The two existential witnesses are chosen inside the same group. The join equals the full subgroup exactly when the two witnesses generate the group. A local Lean check verifies definitional equivalence with the declaration in the selected edition.",
+      "definitions": "The join in the subgroup lattice is the smallest subgroup containing both subgroups. The top subgroup is the whole group. Sylow records a maximal subgroup among the subgroups of prime power order for the specified prime.",
+      "hypotheses": "The simple group is nontrivial. The primes may coincide. The two subgroups are chosen after the primes and need not be distinct. Generation means the smallest subgroup containing both is the whole group.",
+      "reviewer": "site-review-9u02jBV-hTmd90j3u5mcjueinXCJ6Vzz3HWRL9YW2k8",
+      "scope": "No restriction on group families or on the sizes of the primes. Both subgroups may depend on the primes.",
+      "source_statement": "(T. Breuer, R. M. Guralnick). Let $G$ be a finite simple group and let $p_{1},p_{2}$ be any (not\nnecessarily distinct) prime divisors of $|G|$. Then can we always find Sylow $p_{i}$-subgroups\n$H_{i}$ such that $G=\\langle H_{1},H_{2}\\rangle$?"
+    },
+    "dependencies": "Mathlib finite groups, simple groups, prime divisibility, Sylow subgroups and the subgroup lattice.",
+    "domains": "Every finite simple group, and every ordered pair of primes dividing its cardinality.",
+    "nonvacuity": "The cyclic group of order three has both primes equal to three and both subgroups equal to the group.",
+    "preparer": "site-publication-47969809676fc2a9d329be5a7e133be88df63719",
+    "reviewer": "site-review-9u02jBV-hTmd90j3u5mcjueinXCJ6Vzz3HWRL9YW2k8",
+    "source_sha256": "53cc8bc68ad68112416a855705e57433ec617a672df1c4aa478fa90bd4ab6ab6",
+    "target_digest": "7fb74ce8a167e694b5c30ca2a94b5da23cb9a8e461fb159d246d5450d353a861"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "T. Breuer",
+      "R. M. Guralnick"
+    ],
+    "locator": "Formal Conjectures, Kourovka 21.25, question at lines 36 to 38 and declaration at lines 47 to 51",
+    "path": "README.md",
+    "prior_credit": "T. Breuer and R. M. Guralnick proposed the question. T. C. Burness communicated it in the Kourovka Notebook. The Formal Conjectures authors give a Lean statement. Burness and Guralnick proved the nonabelian case when one of the primes is two.",
+    "revision": "47969809676fc2a9d329be5a7e133be88df63719",
+    "sha256": "53cc8bc68ad68112416a855705e57433ec617a672df1c4aa478fa90bd4ab6ab6"
+  },
+  "source_digest": "53cc8bc68ad68112416a855705e57433ec617a672df1c4aa478fa90bd4ab6ab6",
+  "sources": {
+    "README.md": {
+      "sha256": "53cc8bc68ad68112416a855705e57433ec617a672df1c4aa478fa90bd4ab6ab6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.Sylow\nimport Mathlib.GroupTheory.SpecificGroups.Cyclic\n\ndef wishpool_target_prop : Prop :=\n  ∀ (G : Type) [Group G] [Finite G] [IsSimpleGroup G],\n    ∀ p q : ℕ, p.Prime → q.Prime → p ∣ Nat.card G → q ∣ Nat.card G →\n      ∃ (P : Sylow p G) (Q : Sylow q G), (P : Subgroup G) ⊔ (Q : Subgroup G) = ⊤",
+    "state": "preparing",
+    "target_digest": "7fb74ce8a167e694b5c30ca2a94b5da23cb9a8e461fb159d246d5450d353a861"
+  },
+  "target_id": "proposition"
+}

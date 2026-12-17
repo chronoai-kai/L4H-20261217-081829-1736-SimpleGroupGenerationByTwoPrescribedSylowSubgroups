@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "素数阶循环群只有一种可选素数，两个子群均可取全群。",
+      "clause": "group",
+      "conclusion": "对应的两个西洛子群生成整个群，即子群格中的上确界为顶。有限性与单性同时限制同一个群，群阶为自然数基数。",
+      "definitions": "有限性与单性同时限制同一个群，群阶为自然数基数。",
+      "dependencies": "在 Lean 中逐项比较原声明与新目标，二者由定义相等得到等价。",
+      "hypotheses": "两个素数都须整除群阶，允许相等，也没有非交换性要求。",
+      "nonvacuity": "二阶循环群同时取两个二西洛子群，生成要求确实成立。",
+      "quantifiers": "每个有限单群和指定的每对素数，均需存在相应的两个子群。",
+      "scope_and_credit": "笔记第二十一期第二十五题由布鲁尔与古拉尼克提出，固定素数的渐近结果未涵盖全部情况。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "素数阶循环群只有一种可选素数，两个子群均可取全群。",
+      "clause": "primes",
+      "conclusion": "对应的两个西洛子群生成整个群，即子群格中的上确界为顶。两次素性与两次整除条件分别对应两个预先给定的素数。",
+      "definitions": "两次素性与两次整除条件分别对应两个预先给定的素数。",
+      "dependencies": "在 Lean 中逐项比较原声明与新目标，二者由定义相等得到等价。",
+      "hypotheses": "两个素数都须整除群阶，允许相等，也没有非交换性要求。",
+      "nonvacuity": "二阶循环群同时取两个二西洛子群，生成要求确实成立。",
+      "quantifiers": "每个有限单群和指定的每对素数，均需存在相应的两个子群。",
+      "scope_and_credit": "笔记第二十一期第二十五题由布鲁尔与古拉尼克提出，固定素数的渐近结果未涵盖全部情况。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "素数阶循环群只有一种可选素数，两个子群均可取全群。",
+      "clause": "pair",
+      "conclusion": "对应的两个西洛子群生成整个群，即子群格中的上确界为顶。先选素数后选子群，两个存在量词都允许见证重合。",
+      "definitions": "先选素数后选子群，两个存在量词都允许见证重合。",
+      "dependencies": "在 Lean 中逐项比较原声明与新目标，二者由定义相等得到等价。",
+      "hypotheses": "两个素数都须整除群阶，允许相等，也没有非交换性要求。",
+      "nonvacuity": "二阶循环群同时取两个二西洛子群，生成要求确实成立。",
+      "quantifiers": "每个有限单群和指定的每对素数，均需存在相应的两个子群。",
+      "scope_and_credit": "笔记第二十一期第二十五题由布鲁尔与古拉尼克提出，固定素数的渐近结果未涵盖全部情况。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "素数阶循环群只有一种可选素数，两个子群均可取全群。",
+      "clause": "generate",
+      "conclusion": "对应的两个西洛子群生成整个群，即子群格中的上确界为顶。子群格的上确界是包含两个子群的最小子群，顶元素对应全群。",
+      "definitions": "子群格的上确界是包含两个子群的最小子群，顶元素对应全群。",
+      "dependencies": "在 Lean 中逐项比较原声明与新目标，二者由定义相等得到等价。",
+      "hypotheses": "两个素数都须整除群阶，允许相等，也没有非交换性要求。",
+      "nonvacuity": "二阶循环群同时取两个二西洛子群，生成要求确实成立。",
+      "quantifiers": "每个有限单群和指定的每对素数，均需存在相应的两个子群。",
+      "scope_and_credit": "笔记第二十一期第二十五题由布鲁尔与古拉尼克提出，固定素数的渐近结果未涵盖全部情况。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5ef1c149594ce043bf14e753cdcb2b9fff1d931ba70420036b3e7ead096568f0",
+  "repository": "lean4human/L4H-20261217-081829-1736-SimpleGroupGenerationByTwoPrescribedSylowSubgroups",
+  "reviewer_operation": "site-review-9u02jBV-hTmd90j3u5mcjueinXCJ6Vzz3HWRL9YW2k8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "每个有限单群和指定的每对素数，均需存在相应的两个子群。有限群与单性分别作为参数，单性要求非平凡。两个素数都须整除群阶，允许相等，也没有非交换性要求。对应的两个西洛子群生成整个群，即子群格中的上确界为顶。素数阶循环群只有一种可选素数，两个子群均可取全群。二阶循环群同时取两个二西洛子群，生成要求确实成立。在 Lean 中逐项比较原声明与新目标，二者由定义相等得到等价。笔记第二十一期第二十五题由布鲁尔与古拉尼克提出，固定素数的渐近结果未涵盖全部情况。",
+  "source_digest": "53cc8bc68ad68112416a855705e57433ec617a672df1c4aa478fa90bd4ab6ab6",
+  "target_id": "proposition"
+}
