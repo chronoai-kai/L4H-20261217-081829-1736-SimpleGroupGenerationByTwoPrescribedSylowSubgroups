@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-081829-1736-SimpleGroupGenerationByTwoPrescribedSylowSubgroups",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7fb74ce8a167e694b5c30ca2a94b5da23cb9a8e461fb159d246d5450d353a861",
+      "source": {
+        "revision": "47969809676fc2a9d329be5a7e133be88df63719",
+        "path": "README.md",
+        "sha256": "53cc8bc68ad68112416a855705e57433ec617a672df1c4aa478fa90bd4ab6ab6",
+        "authors": [
+          "T. Breuer",
+          "R. M. Guralnick"
+        ],
+        "locator": "Formal Conjectures, Kourovka 21.25, question at lines 36 to 38 and declaration at lines 47 to 51",
+        "prior_credit": "T. Breuer and R. M. Guralnick proposed the question. T. C. Burness communicated it in the Kourovka Notebook. The Formal Conjectures authors give a Lean statement. Burness and Guralnick proved the nonabelian case when one of the primes is two."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite simple group. For any primes $p,q$ dividing $|G|$, possibly equal, do there exist a Sylow $p$-subgroup $P$ and a Sylow $q$-subgroup $Q$ with $\\langle P,Q\\rangle=G$?",
+          "title": "Can Sylow subgroups for any two prescribed primes generate a finite simple group?",
+          "value": "A positive answer would let us prescribe both primes before choosing two Sylow subgroups that generate a finite simple group."
+        },
+        "zh": {
+          "statement": "设 $G$ 为有限单群，$p,q$ 为整除 $|G|$ 的任意两个素数，允许 $p=q$。能否选出西洛 $p$ 子群 $P$ 和西洛 $q$ 子群 $Q$，使得 $\\langle P,Q\\rangle=G$？",
+          "title": "任意指定两个素数，能否选出两个对应的西洛子群生成有限单群？",
+          "value": "若答案肯定，就能先任意指定群阶的两个素因子，再选出对应的两个西洛子群共同生成这个有限单群。"
+        }
+      }
+    }
+  }
 }
