@@ -18,3 +18,24 @@ lake env sh -c 'LEAN_PATH="$1:$LEAN_PATH" lean --trust=0 -DwarningAsError=true "
 ~~~
 
 The three declarations depend on `propext`, `Classical.choice`, and `Quot.sound`.
+
+## A sharper index bound for two distinct Sylow subgroups
+
+Let $P,R$ be distinct Sylow $p$-subgroups, let $H=\langle P,R\rangle$,
+and let $k$ count the Sylow $p$-subgroups of $H$. Then $k>1$,
+$k\equiv1\pmod p$, and $k[G:H]$ divides $[G:P]$. A lower bound $d$
+for the divisors $k>1$ of $[G:P]$ with $k\equiv1\pmod p$ gives
+$[G:H]\le [G:P]/d$. In a simple group this forces $H=G$ whenever
+the group order fails to divide the factorial of that index bound.
+
+At order 1092 a Sylow 7-subgroup has index 156. The only divisor of
+156 greater than one and congruent to one modulo seven is 78.
+Thus the index of the join is at most two and any two distinct Sylow
+7-subgroups generate. The earlier $p+1$ bound gives 19 in this case,
+and $19!$ is divisible by 1092. The result addresses this prime pair
+and leaves the general prescribed-prime target open. [Earlier Sylow-count bound](https://github.com/lean4human/L4H-20261217-081829-1736-SimpleGroupGenerationByTwoPrescribedSylowSubgroups/issues/3#issuecomment-7895908490)
+
+Compile the frozen Target.lean before checking SylowDivisorIndex.lean.
+Lean 4.35.0 verified the criterion and the order-1092 case at trust
+level zero with warnings treated as errors. The original additions are
+shared under CC BY 4.0.
