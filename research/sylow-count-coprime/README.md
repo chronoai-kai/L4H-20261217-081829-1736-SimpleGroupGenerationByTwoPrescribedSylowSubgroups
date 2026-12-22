@@ -39,3 +39,11 @@ Compile the frozen Target.lean before checking SylowDivisorIndex.lean.
 Lean 4.35.0 verified the criterion and the order-1092 case at trust
 level zero with warnings treated as errors. The original additions are
 shared under CC BY 4.0.
+
+## All prescribed prime pairs in degree nine
+
+Lean verifies the degree-nine instance for every unordered pair from the primes two, three, five and seven, including equal primes. Symmetry gives the ordered pairs. The first Sylow subgroup can also be prescribed. Earlier work supplied the mixed odd pairs with one prime three. The new certificates cover the four previously unchecked odd pairs and the pairs involving two. [Earlier degree-nine verification](https://github.com/lean4human/L4H-20261217-081829-1736-SimpleGroupGenerationByTwoPrescribedSylowSubgroups/issues/4#issuecomment-7904264396)
+
+Each certificate supplies two elements of the required prime-power orders. A short word gives a three-cycle. Seven conjugating words yield the three-cycles through a fixed pair of labels and each of the seven other labels. Those cycles generate all three-cycles and hence the alternating group. This adapts the degree-ten argument to the full prime-pair domain in degree nine. [Earlier degree-ten Lean source](https://github.com/chronoai-kai/L4H-20261217-081829-1737-SimpleGroupGenerationWithOneSylowTwoSubgroup/blob/9a43dc52cf954dbf5d56488a5fecdfdfa0c044b9/research/alternating-six-sylow/AlternatingTenSylow.lean)
+
+With the pinned environment, run `lake env lean --trust=0 -DwarningAsError=true ../../research/sylow-count-coprime/AlternatingNineSylowPairs.lean` from `lean/environment`. The kernel checks all ten certificates. The printed declarations use only `propext`, `Classical.choice`, and `Quot.sound`. The full question concerns all finite simple groups.
